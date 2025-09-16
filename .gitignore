@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log*
+.yarn/*
+.pnpm-store/
+dist/
+build/
+# macOS
+.DS_Store
+# env
+.env
